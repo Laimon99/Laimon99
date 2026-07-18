@@ -6,7 +6,7 @@ I am a freelance software developer and MSc student in Data Science at the Unive
 
 I design and build cross-platform applications, data-intensive systems, and analytical tools. My work sits at the intersection of **software engineering**, **data science**, and **financial technology**, with a growing focus on data engineering and quantitative applications.
 
-Alongside my studies, I co-founded **[Nebulas Studios](https://github.com/NebulasStudios)**, where I work on web platforms, mobile applications, and custom software designed around real business requirements.
+Alongside my studies, I co-founded **[Nebulas Studios](https://github.com/NebulasStudio)**, where I work on web platforms, mobile applications, and custom software designed around real business requirements.
 
 ## What I work on
 
