@@ -40,3 +40,8 @@ I am currently strengthening the connection between **software engineering**, **
 
 - **MSc student in Data Science** — University of Milano-Bicocca
 - **BSc in Computer Science for Digital Communication** — University of Milan
+
+## Connect
+
+- **LinkedIn:** [linkedin.com/in/simone-ragusini-b25191219](https://www.linkedin.com/in/simone-ragusini-b25191219/)
+- **GitHub organization:** [Nebulas Studios](https://github.com/NebulasStudio)
