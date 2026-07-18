@@ -1,60 +1,42 @@
 # Simone Ragusini
 
-### Software Developer · Data Science MSc Student · Financial Technology
+### Software Developer · MSc Student in Data Science
 
-I am a freelance software developer and MSc student in Data Science at the University of Milano-Bicocca, with a bachelor's degree in Computer Science for Digital Communication from the University of Milan.
+I am a freelance software developer based in Milan and currently pursuing an **MSc in Data Science** at the University of Milano-Bicocca. I hold a bachelor's degree in **Computer Science for Digital Communication** from the University of Milan.
 
-I design and build cross-platform applications, data-intensive systems, and analytical tools. My work sits at the intersection of **software engineering**, **data science**, and **financial technology**, with a growing focus on data engineering and quantitative applications.
-
-Alongside my studies, I co-founded **[Nebulas Studios](https://github.com/NebulasStudio)**, where I work on web platforms, mobile applications, and custom software designed around real business requirements.
-
-## What I work on
-
-- **Cross-platform software** — applications and libraries built with Flutter and Dart, including Bluetooth Low Energy integrations and device communication.
-- **Data engineering** — ingestion pipelines, multi-source data integration, data-quality assessment, entity resolution, and analytical databases.
-- **Machine learning** — model development, evaluation, and the application of ML and LLM-based methods to real-world data problems.
-- **Financial technology** — market-data infrastructure, strategy analysis, backtesting, and tools supporting quantitative research.
-
-## Selected work
-
-### Cross-platform data-logger framework
-
-A Dart and Flutter framework for communicating with Bluetooth Low Energy data loggers across Android and iOS. The system supports device discovery, connection management, mission configuration, real-time measurements, and historical log downloads.
-
-### Multi-source data integration and entity resolution
-
-An end-to-end data project integrating restaurant information from Google Places, Tripadvisor, and TheFork. The project covers data ingestion, quality measurement, geospatial enrichment, entity resolution, LLM-assisted matching, and analytical querying.
-
-### Financial market data infrastructure
-
-Private research and development work focused on collecting, normalizing, and monitoring high-frequency crypto-market signals. The broader objective is to build reliable datasets and analytical workflows for backtesting and quantitative research.
-
-> Some professional and commercial projects remain private. Public technical case studies and carefully scoped open-source versions are being prepared where possible.
+My profile combines software engineering and data science, with a growing focus on **data-intensive systems**, **financial technology**, and **quantitative applications**. I enjoy turning complex requirements into reliable software, structured data pipelines, and practical analytical tools.
 
 ## Nebulas Studios
 
-Through **[Nebulas Studios](https://github.com/NebulasStudio)**, I collaborate on the design and development of digital products for clients, from initial requirements and system architecture to implementation and delivery. The studio's work includes websites, web platforms, mobile applications, internal management tools, and custom software solutions.
+I am a co-founder and software developer at **[Nebulas Studios](https://github.com/NebulasStudio)**, where I contribute to the design and development of digital products for clients.
 
-## Technical toolkit
+Our work includes websites, web platforms, mobile applications, internal management tools, and custom software solutions, covering the full process from requirements analysis and system design to implementation and delivery.
+
+## Technical profile
 
 | Area | Technologies and practices |
 | --- | --- |
-| Software development | Dart, Flutter, Python, REST APIs, Bluetooth Low Energy |
-| Data and analytics | Python, SQL, data pipelines, data quality, entity resolution, machine learning |
-| Engineering practices | Git, automated testing, Docker, technical documentation |
-| Financial applications | Market-data analysis, backtesting, quantitative research |
+| Software engineering | Dart, Flutter, Python, REST APIs, cross-platform development, Bluetooth Low Energy |
+| Data engineering | Python, SQL, data ingestion, ETL pipelines, data integration, data quality, entity resolution |
+| Data science and AI | Machine learning, statistical analysis, LLM-assisted workflows, model evaluation |
+| Engineering workflow | Git, Docker, automated testing, reproducible environments, technical documentation |
+| Financial applications | Market-data analysis, backtesting, quantitative research, financial tools |
 
-## Current focus
+## Public project navigator
 
-- Building production-oriented data pipelines and reliable data-intensive systems.
-- Strengthening the connection between software engineering, machine learning, and quantitative finance.
-- Turning selected academic and professional projects into clear, reproducible public case studies.
+The table below provides a concise guide to the projects currently available in my public repositories. It will be expanded as additional academic and professional work is prepared for public release.
+
+| Project | Area | Overview | Main technologies |
+| --- | --- | --- | --- |
+| **[Data Management Project](https://github.com/Laimon99/data-management-project)** | Data engineering and analytics | End-to-end integration of restaurant data from Google Places, Tripadvisor, and TheFork, including data-quality assessment, geospatial enrichment, entity resolution, LLM-assisted matching, and analytical queries. | Python, MongoDB, ClickHouse, Playwright, Docker |
+
+> Some professional and commercial projects remain private. When possible, selected projects will be presented through carefully scoped public versions or technical case studies that protect proprietary work.
+
+## Current direction
+
+I am currently strengthening the connection between **software engineering**, **data engineering**, **machine learning**, and **quantitative finance**, with the goal of building production-oriented systems for data-driven and financial applications.
 
 ## Education
 
-- **MSc in Data Science** — University of Milano-Bicocca
+- **MSc student in Data Science** — University of Milano-Bicocca
 - **BSc in Computer Science for Digital Communication** — University of Milan
-
-## Professional interests
-
-I am particularly interested in opportunities and collaborations involving **software engineering**, **data engineering**, **machine learning**, **fintech**, and **quantitative development**.
