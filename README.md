@@ -33,7 +33,7 @@ Private research and development work focused on collecting, normalizing, and mo
 
 ## Nebulas Studios
 
-Through **[Nebulas Studios](https://github.com/NebulasStudios)**, I collaborate on the design and development of digital products for clients, from initial requirements and system architecture to implementation and delivery. The studio's work includes websites, web platforms, mobile applications, internal management tools, and custom software solutions.
+Through **[Nebulas Studios](https://github.com/NebulasStudio)**, I collaborate on the design and development of digital products for clients, from initial requirements and system architecture to implementation and delivery. The studio's work includes websites, web platforms, mobile applications, internal management tools, and custom software solutions.
 
 ## Technical toolkit
 
