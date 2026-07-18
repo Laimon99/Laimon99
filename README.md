@@ -44,4 +44,6 @@ I am currently strengthening the connection between **software engineering**, **
 ## Connect
 
 - **LinkedIn:** [linkedin.com/in/simone-ragusini-b25191219](https://www.linkedin.com/in/simone-ragusini-b25191219/)
+- **Website:** [nebulasstudios.com](https://www.nebulasstudios.com)
+- **Email:** [Simone.ragu@gmail.com](mailto:Simone.ragu@gmail.com)
 - **GitHub organization:** [Nebulas Studios](https://github.com/NebulasStudio)
