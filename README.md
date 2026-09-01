@@ -2,39 +2,48 @@
 
 ### Software Developer · MSc Student in Data Science
 
-I am a freelance software developer based in Milan and currently pursuing an **MSc in Data Science** at the University of Milano-Bicocca. I hold a bachelor's degree in **Computer Science for Digital Communication** from the University of Milan.
+I build data-intensive and quantitative applications that connect software
+engineering, analytical methods and clear product interfaces. I am a freelance
+developer based in Milan and an MSc student in Data Science at the University of
+Milano-Bicocca, with a bachelor's degree in Computer Science for Digital
+Communication from the University of Milan.
 
-My profile combines software engineering and data science, with a growing focus on **data-intensive systems**, **financial technology**, and **quantitative applications**. I enjoy turning complex requirements into reliable software, structured data pipelines, and practical analytical tools.
+> **Portfolio in progress.** This profile is being expanded one case study at a
+> time. The projects below are grouped by area; additional academic and
+> professional work will be added as each public repository is prepared.
 
-## Nebulas Studios
+## Explore by area
 
-I am a co-founder and software developer at **[Nebulas Studios](https://github.com/NebulasStudio)**, where I contribute to the design and development of digital products for clients.
+| Area | Project | Focus |
+| --- | --- | --- |
+| **Quantitative finance & fintech** | **[BondFX](https://github.com/Laimon99/tool-bond)** · [Live demo](https://bondfx-demo.trail-seahorse.workers.dev/) | Explainable cross-currency bond valuation, auditable cash flows and full-stack delivery. |
+| **Data visualization & DeFi analytics** | **[Stablecoin Yield Visualization](https://github.com/Laimon99/stablecoin-yield-visualization)** · [Presentation](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/presentation/stablecoin_yield_presentation.pdf) | Reproducible visual analysis of stablecoin yield persistence, mechanisms and observed TVL response. |
+| Data engineering & integration | [Data Management Project](https://github.com/Laimon99/data-management-project) | Multi-source acquisition, data-quality assessment, entity resolution and analytical storage. |
+| Deep learning & audio ML | [Speech Commands](https://github.com/Laimon99/fdl-project) | Reproducible keyword spotting, neural architecture comparison, robustness and calibration. |
 
-Our work includes websites, web platforms, mobile applications, internal management tools, and custom software solutions, covering the full process from requirements analysis and system design to implementation and delivery.
+BondFX and Stablecoin Yield Visualization are the current featured case studies.
+The other public repositories are being progressively brought to the same
+portfolio presentation standard.
 
 ## Technical profile
 
 | Area | Technologies and practices |
 | --- | --- |
-| Software engineering | Dart, Flutter, Python, REST APIs, cross-platform development, Bluetooth Low Energy |
-| Data engineering | Python, SQL, data ingestion, ETL pipelines, data integration, data quality, entity resolution |
-| Data science and AI | Machine learning, statistical analysis, LLM-assisted workflows, model evaluation |
-| Engineering workflow | Git, Docker, automated testing, reproducible environments, technical documentation |
-| Financial applications | Market-data analysis, backtesting, quantitative research, financial tools |
+| Software engineering | Python, TypeScript, Dart, Flutter, Next.js, FastAPI, REST APIs, cross-platform development, Bluetooth Low Energy |
+| Data engineering | SQL, MongoDB, ClickHouse, Playwright, data ingestion, ETL pipelines, data quality, entity resolution |
+| Data science and AI | PyTorch, statistical analysis, data visualisation, model evaluation, calibration, LLM-assisted workflows |
+| Quantitative applications | Fixed income, FX forwards, valuation, market-data analysis, quantitative research |
+| Engineering workflow | Git, Docker, CI, automated testing, reproducible environments, technical documentation |
 
-## Public project navigator
+## Nebulas Studios
 
-The table below provides a concise guide to the projects currently available in my public repositories. It will be expanded as additional academic and professional work is prepared for public release.
+I am a co-founder and software developer at
+**[Nebulas Studios](https://github.com/NebulasStudio)**, where I contribute to
+the design and development of digital products for clients.
 
-| Project | Area | Overview | Main technologies |
-| --- | --- | --- | --- |
-| **[Data Management Project](https://github.com/Laimon99/data-management-project)** | Data engineering and analytics | End-to-end integration of restaurant data from Google Places, Tripadvisor, and TheFork, including data-quality assessment, geospatial enrichment, entity resolution, LLM-assisted matching, and analytical queries. | Python, MongoDB, ClickHouse, Playwright, Docker |
-
-> Some professional and commercial projects remain private. When possible, selected projects will be presented through carefully scoped public versions or technical case studies that protect proprietary work.
-
-## Current direction
-
-I am currently strengthening the connection between **software engineering**, **data engineering**, **machine learning**, and **quantitative finance**, with the goal of building production-oriented systems for data-driven and financial applications.
+Our work includes websites, web platforms, mobile applications, internal
+management tools and custom software solutions, covering the process from
+requirements analysis and system design to implementation and delivery.
 
 ## Education
 
