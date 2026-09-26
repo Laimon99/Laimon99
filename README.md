@@ -1,58 +1,63 @@
 # Simone Ragusini
 
-### Software Developer · MSc Student in Data Science
+**Software developer · Data Science MSc student · Milan**
 
-I build data-intensive and quantitative applications that connect software
-engineering, analytical methods and clear product interfaces. I am a freelance
-developer based in Milan and an MSc student in Data Science at the University of
-Milano-Bicocca, with a bachelor's degree in Computer Science for Digital
-Communication from the University of Milan.
+I build software that turns data into useful tools and clear explanations.
 
-> **Portfolio in progress.** This profile is being expanded one case study at a
-> time. The projects below are grouped by area; additional academic and
-> professional work will be added as each public repository is prepared.
+[LinkedIn](https://www.linkedin.com/in/simone-ragusini-b25191219/) · [Get in touch](mailto:Simone.ragu@gmail.com)
 
-## Explore by area
+## Selected work
 
-| Area | Project | Focus |
-| --- | --- | --- |
-| **Quantitative finance & fintech** | **[BondFX](https://github.com/Laimon99/tool-bond)** · [Live demo](https://bondfx-demo.trail-seahorse.workers.dev/) | Explainable cross-currency bond valuation, auditable cash flows and full-stack delivery. |
-| **Data visualization & DeFi analytics** | **[Stablecoin Yield Visualization](https://github.com/Laimon99/stablecoin-yield-visualization)** · [Presentation](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/presentation/stablecoin_yield_presentation.pdf) | Reproducible visual analysis of stablecoin yield persistence, mechanisms and observed TVL response. |
-| Data engineering & integration | [Data Management Project](https://github.com/Laimon99/data-management-project) | Multi-source acquisition, data-quality assessment, entity resolution and analytical storage. |
-| Deep learning & audio ML | [Speech Commands](https://github.com/Laimon99/fdl-project) | Reproducible keyword spotting, neural architecture comparison, robustness and calibration. |
+Explore by area. Start with a demo or the findings; follow the technical links for code, methods and validation.
 
-BondFX and Stablecoin Yield Visualization are the current featured case studies.
-The other public repositories are being progressively brought to the same
-portfolio presentation standard.
+### Finance & decision tools
 
-## Technical profile
+**BondFX** — Understand how currency exchange and future payments shape a bond's value, with every calculation open to inspection.
 
-| Area | Technologies and practices |
-| --- | --- |
-| Software engineering | Python, TypeScript, Dart, Flutter, Next.js, FastAPI, REST APIs, cross-platform development, Bluetooth Low Energy |
-| Data engineering | SQL, MongoDB, ClickHouse, Playwright, data ingestion, ETL pipelines, data quality, entity resolution |
-| Data science and AI | PyTorch, statistical analysis, data visualisation, model evaluation, calibration, LLM-assisted workflows |
-| Quantitative applications | Fixed income, FX forwards, valuation, market-data analysis, quantitative research |
-| Engineering workflow | Git, Docker, CI, automated testing, reproducible environments, technical documentation |
+**[Try the demo →](https://bondfx-demo.trail-seahorse.workers.dev/)** · [Code & architecture](https://github.com/Laimon99/tool-bond#architecture)
 
-## Nebulas Studios
+### Data visualization & research
 
-I am a co-founder and software developer at
-**[Nebulas Studios](https://github.com/NebulasStudio)**, where I contribute to
-the design and development of digital products for clients.
+**Stablecoin Yield** — Explore how long high stablecoin yields last, where they come from and how deposited capital changes around yield spikes.
 
-Our work includes websites, web platforms, mobile applications, internal
-management tools and custom software solutions, covering the process from
-requirements analysis and system design to implementation and delivery.
+**[View the visual study →](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/submission/refined/Simone_Ragusini_945119.pdf)** · [Code & methodology](https://github.com/Laimon99/stablecoin-yield-visualization#how-it-works)
 
-## Education
+### Data engineering & integration
 
-- **MSc student in Data Science** — University of Milano-Bicocca
-- **BSc in Computer Science for Digital Communication** — University of Milan
+**Restaurant Reviews** — Bring together Google, Tripadvisor and TheFork data to compare restaurant ratings across Milan and understand where sources disagree.
 
-## Connect
+**[Read the findings →](https://github.com/Laimon99/data-management-project/blob/main/report/overleaf/main.pdf)** · [Code & data pipeline](https://github.com/Laimon99/data-management-project/blob/main/docs/PIPELINE.md)
 
-- **LinkedIn:** [linkedin.com/in/simone-ragusini-b25191219](https://www.linkedin.com/in/simone-ragusini-b25191219/)
-- **Website:** [nebulasstudios.com](https://www.nebulasstudios.com)
-- **Email:** [Simone.ragu@gmail.com](mailto:Simone.ragu@gmail.com)
-- **GitHub organization:** [Nebulas Studios](https://github.com/NebulasStudio)
+### Machine learning & audio
+
+**Speech Commands** — Recognize short spoken commands and investigate how noise affects the result. Five experimental configurations and a local demo.
+
+*Academic project · Code currently private.*
+
+## Professional work & background
+
+Freelance developer and co-founder of **[Nebulas Studios](https://www.nebulasstudios.com)**. I help design and deliver websites, web platforms, mobile apps and custom business tools, from requirements to implementation.
+
+**MSc in Data Science, in progress** — University of Milano-Bicocca  
+**BSc in Computer Science for Digital Communication** — University of Milan
+
+<details>
+<summary><strong>Technical toolkit & deeper reading</strong></summary>
+
+### Toolkit
+
+- **Software:** Python, TypeScript, Dart, Flutter, Next.js, FastAPI, REST APIs, cross-platform development, Bluetooth Low Energy.
+- **Data engineering:** SQL, MongoDB, ClickHouse, Playwright, ingestion, ETL pipelines, data quality, entity resolution.
+- **Data science & AI:** PyTorch, TensorFlow, statistical analysis, data visualization, model evaluation, calibration, LLM-assisted workflows.
+- **Quantitative work:** fixed income, FX forwards, valuation, market-data analysis, quantitative research.
+- **Delivery:** Git, Docker, continuous integration, automated testing, reproducible environments, technical documentation.
+
+### Methods and evidence
+
+- **BondFX:** [valuation validation](https://github.com/Laimon99/tool-bond/blob/main/docs/VALIDATION.md).
+- **Stablecoin Yield:** [research methodology and reproduction](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/docs/refinement.md).
+- **Restaurant Reviews:** [matching records across sources](https://github.com/Laimon99/data-management-project/tree/main/services/transform/entity_resolution) and [integration quality](https://github.com/Laimon99/data-management-project/blob/main/docs/post-integration-assessment.md).
+- **Speech Commands:** neural architecture comparison, reproducible experiments, noise robustness and confidence calibration; documentation currently private.
+- **Professional software:** [Nebulas Studios on GitHub](https://github.com/NebulasStudio).
+
+</details>
