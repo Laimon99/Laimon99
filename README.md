@@ -18,7 +18,7 @@ Open to freelance projects and international collaborations.
 
 ### Data Science & Statistical Analysis
 
-- **[Stablecoin Yield](https://github.com/Laimon99/stablecoin-yield-visualization)** — Yield sustainability and survival analysis · [Visual study ↗](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/submission/refined/Simone_Ragusini_945119.pdf)
+- **[Stablecoin Yield](https://github.com/Laimon99/stablecoin-yield-visualization)** — Yield sustainability and survival analysis · [Visual study ↗](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/portfolio/stablecoin-yield-study.pdf)
 
 ### Data Engineering
 
