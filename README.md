@@ -53,7 +53,7 @@ As an independent software engineer, I work directly with businesses to design a
 ### Methods and evidence
 
 - **BondFX:** [valuation validation](https://github.com/Laimon99/bondfx/blob/main/docs/VALIDATION.md).
-- **Stablecoin Yield:** [research methodology and reproduction](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/docs/refinement.md).
+- **Stablecoin Yield:** [research methodology and reproduction](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/docs/pipeline/refinement.md).
 - **Milan Restaurant Ratings:** [matching records across sources](https://github.com/Laimon99/data-management-project/tree/main/services/transform/entity_resolution) and [integration quality](https://github.com/Laimon99/data-management-project/blob/main/docs/post-integration-assessment.md).
 
 </details>
