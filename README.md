@@ -12,31 +12,17 @@ Open to freelance projects and international collaborations.
 
 ## Selected work
 
-Explore by area. Start with a demo or the findings; follow the technical links for code, methods and validation.
+### Quantitative Finance
 
-### Finance & decision tools
+- **[BondFX](https://github.com/Laimon99/tool-bond)** — Fixed-income valuation and FX modelling · [Live demo ↗](https://bondfx-demo.trail-seahorse.workers.dev/)
 
-**BondFX** — Understand how currency exchange and future payments shape a bond's value, with every calculation open to inspection.
+### Data Science & Statistical Analysis
 
-**[Try the demo →](https://bondfx-demo.trail-seahorse.workers.dev/)** · [Code & architecture](https://github.com/Laimon99/tool-bond#architecture)
+- **[Stablecoin Yield](https://github.com/Laimon99/stablecoin-yield-visualization)** — Yield sustainability and survival analysis · [Visual study ↗](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/submission/refined/Simone_Ragusini_945119.pdf)
 
-### Data visualization & research
+### Data Engineering
 
-**Stablecoin Yield** — Explore how long high stablecoin yields last, where they come from and how deposited capital changes around yield spikes.
-
-**[View the visual study →](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/submission/refined/Simone_Ragusini_945119.pdf)** · [Code & methodology](https://github.com/Laimon99/stablecoin-yield-visualization#how-it-works)
-
-### Data engineering & integration
-
-**Restaurant Reviews** — Bring together Google, Tripadvisor and TheFork data to compare restaurant ratings across Milan and understand where sources disagree.
-
-**[Read the findings →](https://github.com/Laimon99/data-management-project/blob/main/deliverables/reports/data-management-project-report.pdf)** · [Code & data pipeline](https://github.com/Laimon99/data-management-project/blob/main/docs/PIPELINE.md)
-
-### Machine learning & audio
-
-**Speech Commands** — Recognize short spoken commands and investigate how noise affects the result. Five experimental configurations and a local demo.
-
-*Academic project · Code currently private.*
+- **[Milan Restaurant Ratings](https://github.com/Laimon99/data-management-project)** — Data integration and entity resolution · [Research report ↗](https://github.com/Laimon99/data-management-project/blob/main/deliverables/reports/data-management-project-report.pdf)
 
 ## Professional work & background
 
@@ -60,7 +46,7 @@ Freelance developer and co-founder of **[Nebulas Studios](https://www.nebulasstu
 
 - **BondFX:** [valuation validation](https://github.com/Laimon99/tool-bond/blob/main/docs/VALIDATION.md).
 - **Stablecoin Yield:** [research methodology and reproduction](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/docs/refinement.md).
-- **Restaurant Reviews:** [matching records across sources](https://github.com/Laimon99/data-management-project/tree/main/services/transform/entity_resolution) and [integration quality](https://github.com/Laimon99/data-management-project/blob/main/docs/post-integration-assessment.md).
+- **Milan Restaurant Ratings:** [matching records across sources](https://github.com/Laimon99/data-management-project/tree/main/services/transform/entity_resolution) and [integration quality](https://github.com/Laimon99/data-management-project/blob/main/docs/post-integration-assessment.md).
 - **Speech Commands:** neural architecture comparison, reproducible experiments, noise robustness and confidence calibration; documentation currently private.
 - **Professional software:** [Nebulas Studios on GitHub](https://github.com/NebulasStudio).
 
