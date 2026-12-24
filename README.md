@@ -26,7 +26,7 @@ Explore by area. Start with a demo or the findings; follow the technical links f
 
 **Restaurant Reviews** — Bring together Google, Tripadvisor and TheFork data to compare restaurant ratings across Milan and understand where sources disagree.
 
-**[Read the findings →](https://github.com/Laimon99/data-management-project/blob/main/report/overleaf/main.pdf)** · [Code & data pipeline](https://github.com/Laimon99/data-management-project/blob/main/docs/PIPELINE.md)
+**[Read the findings →](https://github.com/Laimon99/data-management-project/blob/main/deliverables/reports/data-management-project-report.pdf)** · [Code & data pipeline](https://github.com/Laimon99/data-management-project/blob/main/docs/PIPELINE.md)
 
 ### Machine learning & audio
 
