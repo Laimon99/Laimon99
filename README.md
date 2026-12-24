@@ -1,8 +1,12 @@
 # Simone Ragusini
 
-**Software developer · Data Science MSc student · Milan**
+**Freelance Software Engineer · MSc Data Science Student · Milan, Italy**
 
-I build software that turns data into useful tools and clear explanations.
+I develop custom software, mobile applications and data-driven solutions for businesses.
+
+Alongside my MSc in Data Science at the University of Milano-Bicocca, I explore machine learning, data engineering and quantitative finance through research and applied projects.
+
+Open to freelance projects and international collaborations.
 
 [LinkedIn](https://www.linkedin.com/in/simone-ragusini-b25191219/) · [Get in touch](mailto:Simone.ragu@gmail.com)
 
