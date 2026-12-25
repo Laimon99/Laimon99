@@ -12,6 +12,10 @@ Open to freelance projects and curricular internships in Data Science.
 
 ## Selected work
 
+### Artificial Intelligence & Deep Learning
+
+- **[Speech Commands Lab](https://github.com/Laimon99/speech-commands)** — Voice command recognition and noise robustness · [Live demo ↗](https://speech-commands.trail-seahorse.workers.dev/)
+
 ### Quantitative Finance
 
 - **[BondFX](https://github.com/Laimon99/bondfx)** — Fixed-income valuation and FX modelling · [Live demo ↗](https://bondfx-demo.trail-seahorse.workers.dev/)
@@ -52,6 +56,7 @@ As an independent software engineer, I work directly with businesses to design a
 
 ### Methods and evidence
 
+- **Speech Commands Lab** — [Model evaluation and noise robustness](https://github.com/Laimon99/speech-commands/blob/main/docs/final_report.md) and [model card](https://github.com/Laimon99/speech-commands/blob/main/docs/model_card.md).
 - **BondFX:** [valuation validation](https://github.com/Laimon99/bondfx/blob/main/docs/VALIDATION.md).
 - **Stablecoin Yield:** [research methodology and reproduction](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/docs/pipeline/refinement.md).
 - **Milan Restaurant Ratings:** [matching records across sources](https://github.com/Laimon99/data-management-project/tree/main/services/transform/entity_resolution) and [integration quality](https://github.com/Laimon99/data-management-project/blob/main/docs/post-integration-assessment.md).
