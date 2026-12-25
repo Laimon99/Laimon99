@@ -6,9 +6,9 @@ I develop custom software, mobile applications and data-driven solutions for bus
 
 Alongside my MSc in Data Science at the University of Milano-Bicocca, I explore machine learning, data engineering and quantitative finance through research and applied projects.
 
-Open to freelance projects and international collaborations.
+Open to freelance projects and curricular internships in Data Science.
 
-[LinkedIn](https://www.linkedin.com/in/simone-ragusini-b25191219/) · [Get in touch](mailto:Simone.ragu@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/simone-ragusini/) · [Get in touch](mailto:simone.ragu@gmail.com)
 
 ## Selected work
 
