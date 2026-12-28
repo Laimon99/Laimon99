@@ -22,6 +22,7 @@ Open to freelance projects and curricular internships in Data Science.
 
 ### Data Science & Statistical Analysis
 
+- **[Populism & Corruption](https://github.com/VYelisieievV/data-science-lab-bicocca)** — Political corruption and panel data analysis across 96 countries · [Interactive study ↗](https://populism-corruption.trail-seahorse.workers.dev/)
 - **[Stablecoin Yield](https://github.com/Laimon99/stablecoin-yield-visualization)** — Yield sustainability and survival analysis · [Visual study ↗](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/portfolio/stablecoin-yield-study.pdf)
 
 ### Data Engineering
@@ -58,6 +59,7 @@ As an independent software engineer, I work directly with businesses to design a
 
 - **Speech Commands Lab** — [Model evaluation and noise robustness](https://github.com/Laimon99/speech-commands/blob/main/docs/final_report.md) and [model card](https://github.com/Laimon99/speech-commands/blob/main/docs/model_card.md).
 - **BondFX:** [valuation validation](https://github.com/Laimon99/bondfx/blob/main/docs/VALIDATION.md).
+- **Populism & Corruption** — [Corruption decomposition](https://github.com/VYelisieievV/data-science-lab-bicocca/blob/main/docs/explanation/corruption_decomposition_explained.md) and [statistical robustness analysis](https://github.com/VYelisieievV/data-science-lab-bicocca/blob/main/notebooks/05_corruption_decomposition.ipynb).
 - **Stablecoin Yield:** [research methodology and reproduction](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/docs/pipeline/refinement.md).
 - **Milan Restaurant Ratings:** [matching records across sources](https://github.com/Laimon99/data-management-project/tree/main/services/transform/entity_resolution) and [integration quality](https://github.com/Laimon99/data-management-project/blob/main/docs/post-integration-assessment.md).
 
