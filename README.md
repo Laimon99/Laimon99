@@ -8,26 +8,26 @@ Alongside my MSc in Data Science at the University of Milano-Bicocca, I explore 
 
 Open to freelance projects and curricular internships in Data Science.
 
-[LinkedIn](https://www.linkedin.com/in/simone-ragusini/) · [Get in touch](mailto:simone.ragu@gmail.com)
+[Portfolio](https://simone-ragusini.trail-seahorse.workers.dev/en) · [LinkedIn](https://www.linkedin.com/in/simone-ragusini/) · [Get in touch](mailto:simone.ragu@gmail.com)
 
 ## Selected work
 
 ### Artificial Intelligence & Deep Learning
 
-- **[Speech Commands Lab](https://github.com/Laimon99/speech-commands)** — Voice command recognition and noise robustness · [Live demo ↗](https://speech-commands.trail-seahorse.workers.dev/)
+- **[Speech Commands Lab](https://github.com/Laimon99/speech-commands)** — Voice command recognition and noise robustness · [Live demo ↗](https://simone-ragusini.trail-seahorse.workers.dev/en/projects/speech-commands)
 
 ### Quantitative Finance
 
-- **[BondFX](https://github.com/Laimon99/bondfx)** — Fixed-income valuation and FX modelling · [Live demo ↗](https://bondfx-demo.trail-seahorse.workers.dev/)
+- **[BondFX](https://github.com/Laimon99/bondfx)** — Fixed-income valuation and FX modelling · [Live demo ↗](https://simone-ragusini.trail-seahorse.workers.dev/en/projects/bondfx)
 
 ### Data Science & Statistical Analysis
 
-- **[Populism & Corruption](https://github.com/VYelisieievV/data-science-lab-bicocca)** — Political corruption and panel data analysis across 96 countries · [Interactive study ↗](https://populism-corruption.trail-seahorse.workers.dev/)
-- **[Stablecoin Yield](https://github.com/Laimon99/stablecoin-yield-visualization)** — Yield sustainability and survival analysis · [Visual study ↗](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/portfolio/stablecoin-yield-study.pdf)
+- **[Populism & Corruption](https://github.com/VYelisieievV/data-science-lab-bicocca)** — Political corruption and panel data analysis across 96 countries · [Interactive study ↗](https://simone-ragusini.trail-seahorse.workers.dev/en/projects/data-science-lab)
+- **[Stablecoin Yield](https://github.com/Laimon99/stablecoin-yield-visualization)** — Yield sustainability and survival analysis · [Case study](https://simone-ragusini.trail-seahorse.workers.dev/en/projects/stablecoin-yield) · [Visual study ↗](https://github.com/Laimon99/stablecoin-yield-visualization/blob/main/outputs/portfolio/stablecoin-yield-study.pdf)
 
 ### Data Engineering
 
-- **[Milan Restaurant Ratings](https://github.com/Laimon99/data-management-project)** — Data integration and entity resolution · [Research report ↗](https://github.com/Laimon99/data-management-project/blob/main/deliverables/reports/data-management-project-report.pdf)
+- **[Milan Restaurant Ratings](https://github.com/Laimon99/data-management-project)** — Data integration and entity resolution · [Case study](https://simone-ragusini.trail-seahorse.workers.dev/en/projects/data-management) · [Research report ↗](https://github.com/Laimon99/data-management-project/blob/main/deliverables/reports/data-management-project-report.pdf)
 
 ## Professional experience & expertise
 
